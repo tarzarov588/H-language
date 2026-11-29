@@ -1,0 +1,5 @@
+<dir>
+  locateDirectory("~~/Android/media/") {
+        directoryCreates("hidg Language/kkk/")
+          }
+</dir>
