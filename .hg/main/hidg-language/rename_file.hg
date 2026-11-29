@@ -1,0 +1,8 @@
+<file>
+  <rename>
+    directoryFile("~~/DCIM/Camera/oitz.txt") {
+      renameFile()
+      nameFile("ghhhhhhhhhhhbbqwertyqwertyqwertyqwertyuiopaswdfgh.txt.txt")
+}
+  </rename>
+</file>
