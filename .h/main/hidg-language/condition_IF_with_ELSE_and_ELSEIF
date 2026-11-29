@@ -1,0 +1,18 @@
+<condition>
+    writing=true
+      $IF (nota >= 7) {
+        show("Aprovado!");
+    }
+
+  connects, else() elseif()
+  connect, $ELSEIF(
+
+    $ELSEIF (nota >= 5) {
+        show("Recuperação!");
+    })
+
+    connect, $ELSE(
+    $ELSE {
+        show("Reprovado!");
+    })
+</condition>
