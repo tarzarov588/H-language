@@ -1,8 +1,8 @@
 <functions>
     function somar(a, b) {
         functionExecute("true") {
+         show(result)
             return(a + b)
-              show(result)
         }
     }
 </functions>
