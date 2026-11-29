@@ -1,0 +1,7 @@
+<dir>
+  <delete>
+     directoryLocal("~~/Android/media/dir para divertir") {
+       deleteDirectory()
+}
+  </delete>
+</dir>
