@@ -1,0 +1,5 @@
+<file>
+  directoryFile("~~/Android/media/oitz.txt") {
+    consultInfo()
+}
+</file>
