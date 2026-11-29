@@ -14,7 +14,7 @@ Data de criação: 28/11/2026
 
 [2] ARQUIVOS E EXECUÇÃO
 
-Extensão dos arquivos: .h
+Extensão dos arquivos: .hg
 Extensão dos executáveis: .exeh
 Modelo de execução: Híbrido
 Linguagem de implementação: C
@@ -81,7 +81,7 @@ Creation date: 11/28/2026
 
 [2] FILES AND EXECUTION
 
-File extension: .h
+File extension: .hg
 Executable extension: .exeh
 Execution model: Hybrid
 Implementation language: C
