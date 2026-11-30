@@ -1,0 +1,289 @@
+# ==========================================
+# HIDG — H-LANGUAGE
+# Git Ignore Configuration
+# ==========================================
+
+# ------------------------------------------
+# Build directories
+# ------------------------------------------
+
+/build/
+/builds/
+/out/
+/output/
+/dist/
+/target/
+/bin/
+/obj/
+/debug/
+/release/
+/artifacts/
+
+# ------------------------------------------
+# Hidg compiled files
+# ------------------------------------------
+
+*.exeh
+*.hobj
+*.hlib
+*.hcache
+*.hbuild
+*.hdebug
+
+# ------------------------------------------
+# C / C++ compiled files
+# ------------------------------------------
+
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.pch
+*.gch
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+*.dSYM/
+
+# ------------------------------------------
+# CMake
+# ------------------------------------------
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+Makefile.cmake
+
+# ------------------------------------------
+# Make / Ninja
+# ------------------------------------------
+
+.ninja_deps
+.ninja_log
+.ninja_lock
+build.ninja
+*.make
+
+# ------------------------------------------
+# Compiler temporary files
+# ------------------------------------------
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.old
+*.orig
+*.rej
+*.lock
+*.pid
+
+# ------------------------------------------
+# Logs
+# ------------------------------------------
+
+*.log
+logs/
+log/
+
+# ------------------------------------------
+# Cache
+# ------------------------------------------
+
+.cache/
+.cache-*/
+*.cache
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ------------------------------------------
+# IDEs and editors
+# ------------------------------------------
+
+.idea/
+.vscode/
+*.iml
+*.sublime-workspace
+*.code-workspace
+.project
+.classpath
+.settings/
+.nbproject/
+.history/
+
+# ------------------------------------------
+# Android
+# ------------------------------------------
+
+.gradle/
+local.properties
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ------------------------------------------
+# Java / Kotlin / Gradle
+# ------------------------------------------
+
+.gradle/
+gradle-app.setting
+gradle-build/
+.kotlin/
+hs_err_pid*
+replay_pid*
+
+# ------------------------------------------
+# Python
+# ------------------------------------------
+
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+ENV/
+pip-wheel-metadata/
+wheels/
+share/python-wheels/
+
+# ------------------------------------------
+# Node.js
+# ------------------------------------------
+
+node_modules/
+.npm/
+.yarn/
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.nyc_output/
+
+# ------------------------------------------
+# Rust
+# ------------------------------------------
+
+/target/
+Cargo.lock
+
+# ------------------------------------------
+# Go
+# ------------------------------------------
+
+*.test
+coverage.out
+vendor/
+
+# ------------------------------------------
+# Windows
+# ------------------------------------------
+
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ------------------------------------------
+# macOS
+# ------------------------------------------
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.VolumeIcon.icns
+
+# ------------------------------------------
+# Linux
+# ------------------------------------------
+
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ------------------------------------------
+# BSD
+# ------------------------------------------
+
+*.core
+core
+
+# ------------------------------------------
+# Environment and secrets
+# ------------------------------------------
+
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+private/
+
+# ------------------------------------------
+# Archives and packages
+# ------------------------------------------
+
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bz2
+*.xz
+*.iso
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.msi
+
+# ------------------------------------------
+# Coverage and profiling
+# ------------------------------------------
+
+coverage/
+coverage.xml
+htmlcov/
+.prof/
+.profdata
+*.lcov
+
+# ------------------------------------------
+# Documentation temporary files
+# ------------------------------------------
+
+*.pdf~
+*.md~
+*.txt~
